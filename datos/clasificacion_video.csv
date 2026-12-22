@@ -1,0 +1,24 @@
+numero,jugador,partido,tiempo,reloj,presionado,categoria,nota
+1,Enzo,Arabia Saudita,2do tiempo,102:15 (90+12),No,Arriesgó,
+2,Enzo,México,2do tiempo,73:01,No,Despeje,Es mas un despeje que un pase
+3,Enzo,México,2do tiempo,90:17 (90+0),Sí,Error presionado,"Erra un pase muy presionado, cayendose"
+4,Enzo,Polonia,1er tiempo,5:49,No,Arriesgó,"Quiso arriesgar pero le salio muy mal, cuenta como error"
+5,Enzo,Polonia,1er tiempo,14:45,Sí,Error presionado,Erra el pase y la recupera al instante. Si lo estaban presionando.
+6,Enzo,Polonia,2do tiempo,62:48,No,Error simple,
+7,Enzo,Australia,2do tiempo,67:39,Sí,Error presionado,Lo presionaban
+8,Enzo,Australia,2do tiempo,73:15,Sí,Arriesgó,Quiso dar un pase muy largo sin carrera
+9,Enzo,Australia,2do tiempo,94:26 (90+4),No,Despeje,Fue un despeje
+10,Enzo,Países Bajos,1er tiempo,0:38,Sí,Error presionado,
+11,Enzo,Países Bajos,1er tiempo,22:19,No,Despeje,Despeje
+12,Enzo,Países Bajos,2do tiempo,55:35,No,Despeje,Despeje
+13,Enzo,Países Bajos,2do tiempo,60:37,Sí,Error presionado,
+14,Enzo,Croacia,2do tiempo,51:44,Sí,Error presionado,
+15,Enzo,Croacia,2do tiempo,64:25,No,Error simple,
+16,Enzo,Francia,1er tiempo,38:20,No,Error simple,
+17,Enzo,Francia,2do tiempo,53:33,No,Despeje,Despeje
+18,Enzo,Francia,2do tiempo,60:25,No,Despeje,Despeje
+19,Enzo,Francia,"Alargue, 1ro",90:34,No,Otra cosa,"El pase estaba bien, De Paul tarda en ir a buscarlo"
+20,Paredes,Polonia,2do tiempo,84:11,No,Error simple,
+21,Paredes,Países Bajos,2do tiempo,67:52,No,Error simple,
+22,Paredes,Países Bajos,2do tiempo,87:52,No,Error simple,
+23,Paredes,Países Bajos,"Alargue, 2do",111:14,No,Error presionado,
