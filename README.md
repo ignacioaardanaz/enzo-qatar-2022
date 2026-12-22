@@ -61,6 +61,8 @@ Hace falta internet, porque los partidos se bajan de StatsBomb.
 
 ## Créditos
 
+![Hudl StatsBomb](graficos/logo_statsbomb.png)
+
 - **Datos:** [StatsBomb Open Data](https://github.com/statsbomb/open-data). Los datos de los partidos no se incluyen acá: se bajan de su repositorio.
 - **Autor:** Ignacio Ardanaz, estudiante de la Licenciatura en Economía (UBA). La pregunta, las hipótesis y la revisión en video son propias.
 - **Asistencia:** el código, los cálculos y parte de la redacción se hicieron con ayuda de Claude, un modelo de inteligencia artificial, como parte de mi aprendizaje de R.
