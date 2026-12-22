@@ -2,6 +2,8 @@
 
 Un análisis del Mundial de Qatar 2022 con datos abiertos de StatsBomb, R y revisión en video.
 
+**[Leer el artículo completo](ARTICULO.md)**
+
 **Resultado principal:** con Enzo Fernández en la cancha, Argentina remató 12,3 veces cada 90 minutos, contra 5,0 sin él. La diferencia se mantiene al mirar solo los minutos empatados, pero los datos no permiten atribuirla solo a su ingreso.
 
 ![Remates cada 90 minutos, con y sin Enzo](graficos/04_argentina_con_y_sin_enzo.png)
